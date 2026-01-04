@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Puja</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Book Your Puja</h2>
+
+<form onsubmit="submitBooking(event)">
+  <input id="name" placeholder="Full Name" required>
+  <input id="gotra" placeholder="Gotra">
+  <input id="address" placeholder="Address">
+  <input id="contact" placeholder="Contact Number" required>
+  <input id="whatsapp" placeholder="WhatsApp Number" required>
+
+  <select id="temple" onchange="updateAmount()" required>
+    <option value="">Select Temple</option>
+    <option value="Bakreswar">Bakreswar</option>
+    <option value="Kankalitala">Kankalitala</option>
+  </select>
+
+  <select id="package" onchange="updateAmount()" required>
+    <option value="">Select Package</option>
+    <option value="Normal Puja">Normal Puja</option>
+    <option value="Special Puja">Special Puja</option>
+  </select>
+
+  <input id="amount" placeholder="Amount" readonly>
+  <input id="utr" placeholder="Transaction ID / UTR" required>
+
+  <button type="submit">Submit Booking</button>
+</form>
+
+<p>💬 <a href="https://wa.me/9007376378" target="_blank">Book via WhatsApp</a></p>
+<p>📞 <a href="tel:6290788649">Call Now</a></p>
+
+<script src="script.js"></script>
+</body>
+</html>
